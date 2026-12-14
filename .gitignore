@@ -1,0 +1,5 @@
+*.class
+.vscode/
+connect.vscode/
+.env
+config.properties
